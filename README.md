@@ -22,7 +22,7 @@ https://github.com/entbappy/End-to-End-Book-Recommender-System.git
 ### STEP 01- Create a conda environment after opening the repository
 
 ```bash
-conda create -n books python=3.7.10 -y
+conda create -n books python=3.13 -y
 ```
 
 ```bash
